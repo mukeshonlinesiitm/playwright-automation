@@ -1,0 +1,12 @@
+venv/
+.env
+auth-state.json
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+test-results/
+reports/
+screenshots/
+allure-results/
+*.log
